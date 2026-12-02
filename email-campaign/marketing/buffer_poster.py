@@ -47,6 +47,16 @@ ORG = "6aff847eec5a90c17580fe28"
 DAYS_AHEAD = 2            # Buffer's free plan holds 10 queued posts per channel. Instagram gets 2 Reels + 1 Story a day,
                           # so today plus 2 days ahead is at most 9 waiting
 SLOT_TIMES = {1: (12, 0), 2: (18, 0)}   # local time (Mac's time zone)
+# YouTube gives Buffer's free plan 2 Shorts per rolling 24 hours; noon + 6 pm every day sits on that edge and
+# some 6 pm posts failed ("daily posting limit"). From YT_MANUAL_START Buffer posts only the noon Short and Step
+# uploads the 6 pm one himself in YouTube (listed with copy-ready title and description on the posting kit page).
+YT_MANUAL_START = "2026-12-02"
+YT_MANUAL = {"2026-11-28-he-scares-me.mp4", "2026-11-30-learn-from-nature.mp4"}   # failed in Buffer, posted by hand
+
+
+def yt_manual(p):
+    return p["id"] in YT_MANUAL or (p["slot"] == 2 and p["date"] >= YT_MANUAL_START)
+
 YT_CATEGORY = "27"        # Education
 # every Instagram Reel also goes to the Story, this many minutes later, so Step can add it to the WMDA highlight
 # (Instagram lets no app add to highlights). Story keys in scheduled.json end in "|instagram_story".
@@ -496,6 +506,8 @@ def run(dry=False):
         for c, kind in targets:
             if not wants(c["service"], p["platforms"]) or c["service"] == "linkedin":
                 continue   # LinkedIn runs on its own one-a-day queue (schedule_linkedin)
+            if kind == "youtube" and yt_manual(p):
+                continue   # Step uploads this Short himself (see YT_MANUAL_START)
             story = kind == "instagram_story"
             when = due + dt.timedelta(minutes=IG_STORY_AFTER) if story else due
             if when < now + dt.timedelta(minutes=10):

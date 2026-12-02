@@ -25,6 +25,13 @@ START = "2026-11-24"          # first day of the calendar: everything since then
 AHEAD = 8                      # days of upcoming posts included, so a week can be scheduled in one sitting
 IG_START = ("2026-11-26", 2)   # first Instagram post not sent by Buffer (Instagram disconnected from Buffer on Nov 26)
 TIMES = {1: "12:00 PM", 2: "3:00 PM"}   # Step, Nov 27: Instagram followers are least active at 6 PM
+# YouTube Shorts Step uploads himself (buffer_poster.yt_manual): the 6 pm slot. Uploading in YouTube itself doesn't
+# count toward Buffer's 2-a-day YouTube limit (Step, Dec 1).
+YT_TIME = "6:00 PM"
+YT_LISTS = {"all": "WMDA 2016: The Full Library", "porcelain": "Porcelain Secrets · WMDA 2016",
+            "competitors": "Meet the Competitors · WMDA 2016", "bench": "At the Bench · WMDA 2016",
+            "removable": "The Removable Side · WMDA 2016", "demos": "Live Demos · WMDA 2016",
+            "hosts": "Meet Your Hosts · WMDA 2016"}
 
 
 def address(bp):
@@ -44,12 +51,18 @@ def publish(bp, lib_url):
             continue
         ig = "Instagram" in p["platforms"] and (p["date"], p["slot"]) >= IG_START
         fb = "Facebook" in p["platforms"]
-        if not (ig or fb):
+        yt = bp.wants("youtube", p["platforms"]) and bp.yt_manual(p)
+        if not (ig or fb or yt):
             continue
+        clean = lambda t: t.replace("<", "").replace(">", "")
         posts.append({"id": p["id"], "date": p["date"], "slot": p["slot"], "hook": p["hook"], "video": p["video_url"],
-                      "time": TIMES.get(p["slot"], ""), "ig": ig, "story": ig, "fb": fb,
+                      "time": TIMES.get(p["slot"], "") if (ig or fb) else YT_TIME, "ig": ig, "story": ig, "fb": fb,
                       # one caption: Step posts on Instagram and shares the same post to Facebook
-                      "cap": bp.caption_for(p, "instagram" if ig else "facebook", lib_url)})
+                      "cap": bp.caption_for(p, "instagram" if ig else "facebook", lib_url) if (ig or fb) else "",
+                      "yt": yt, "yt_time": YT_TIME,
+                      "yt_title": clean(p["yt_title"])[:100] if yt else "",
+                      "yt_desc": clean(bp.caption_for(p, "youtube", lib_url))[:5000] if yt else "",
+                      "yt_lists": [YT_LISTS["all"], YT_LISTS.get(p.get("playlist", "bench"), YT_LISTS["bench"])] if yt else []})
     page = PAGE.replace("__POSTS__", json.dumps(posts, ensure_ascii=False).replace("</", "<\\/"))
     bp.r2_put_bytes(page.encode(), key, "text/html; charset=utf-8", "no-cache")
     return url
@@ -59,7 +72,7 @@ PAGE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Meta posts</title>
+<title>Posts to do by hand</title>
 <style>
 :root { --bg:#f4ede3; --card:#fffaf3; --ink:#141210; --muted:#6b635a; --gold:#b98a4c; --line:#e3d8c8; --ok:#3f7d4e; }
 @media (prefers-color-scheme: dark) { :root { --bg:#141210; --card:#1f1b17; --ink:#f4ede3; --muted:#a89f94; --gold:#d4a868; --line:#3a332b; --ok:#7cc48c; } }
@@ -91,8 +104,8 @@ label.posted input { width:22px; height:22px; accent-color:var(--ok); }
 .how ol { margin:6px 0 0; padding-left:20px; }
 </style></head>
 <body><main>
-<h1>Instagram + Facebook posts</h1>
-<p class="sub">Everything for Meta, by day. Buffer now does YouTube, TikTok and LinkedIn on its own.</p>
+<h1>Instagram, Facebook + YouTube posts</h1>
+<p class="sub">Everything to post by hand, by day. Buffer does TikTok, LinkedIn and the noon YouTube Short on its own.</p>
 <div class="how"><strong style="color:var(--gold)">Always choose REEL, never POST</strong> (POST crops the vertical video to a square).<br>
 <strong>Each clip, in the Instagram app:</strong><ol>
 <li><b>Copy caption</b> here, then <b>Share video</b> (or <b>Download video</b> and save it to Photos).</li>
@@ -100,19 +113,25 @@ label.posted input { width:22px; height:22px; accent-color:var(--ok); }
 <li>Paste the caption. Keep <b>Share to Facebook</b> on: that posts it to your Facebook profile too.</li>
 <li>To post later: <b>More options</b> → <b>Schedule</b>, pick the card's date and time, then <b>Schedule</b>. Tick <b>Instagram Reel</b> and <b>Facebook</b> here.</li>
 <li>Once the Reel is live, share it to your <b>Story</b>: open the Reel, tap the <b>paper plane</b> → <b>Add to story</b> → <b>Your story</b>. Then open the Story, tap <b>Highlight</b> → <b>WMDA</b>. Tick <b>Story</b>.</li></ol>
-Meta Business Suite only works for Facebook Pages, so it isn't used.</div>
+Meta Business Suite only works for Facebook Pages, so it isn't used.<br><br>
+<strong style="color:var(--gold)">YouTube Short (cards marked YouTube)</strong><ol>
+<li><b>Download video</b> (computer) or <b>Share video</b> → Save Video (phone).</li>
+<li>Computer: <b>studio.youtube.com</b> → <b>Create</b> → <b>Upload videos</b>. Phone: YouTube app → <b>+</b> → <b>Upload a video</b>. It's vertical and short, so YouTube makes it a Short.</li>
+<li><b>Copy title</b> and <b>Copy description</b> here and paste them.</li>
+<li>Add it to both playlists shown on the card. Audience: <b>No, it's not made for kids</b>.</li>
+<li>Visibility: <b>Schedule</b> for the card's date and time (Public), or <b>Public</b> now for a late one. Tick <b>YouTube Short</b>.</li></ol></div>
 <div id="list"></div>
 </main><div class="toast" id="toast"></div>
 <script>
 const POSTS = __POSTS__;
-const KEYS = { fb: 'fb-posted', ig: 'ig-posted', story: 'story-posted' };
+const KEYS = { fb: 'fb-posted', ig: 'ig-posted', story: 'story-posted', yt: 'yt-posted' };
 const store = {
   get(t) { try { return JSON.parse(localStorage.getItem(KEYS[t]) || '{}') } catch { return {} } },
   set(t, v) { try { localStorage.setItem(KEYS[t], JSON.stringify(v)) } catch {} },
 };
-const tasks = (p) => ['ig', 'story', 'fb'].filter((t) => p[t]);
+const tasks = (p) => ['ig', 'story', 'fb', 'yt'].filter((t) => p[t]);
 const isDone = (p, m) => tasks(p).every((t) => m[t][p.id]);
-const marks = () => ({ fb: store.get('fb'), ig: store.get('ig'), story: store.get('story') });
+const marks = () => ({ fb: store.get('fb'), ig: store.get('ig'), story: store.get('story'), yt: store.get('yt') });
 const today = new Date(); const pad = (n) => String(n).padStart(2, '0');
 const todayStr = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
 const nice = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
@@ -135,15 +154,19 @@ async function share(p, btn) {
 function card(p, m) {
   const el = document.createElement('div'); el.className = 'card' + (isDone(p, m) ? ' done' : '');
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-  const where = [p.ig && 'Instagram Reel', p.story && 'Story', p.fb && 'Facebook'].filter(Boolean).join(' · ');
-  const label = { ig: 'Instagram Reel', story: 'Story (Reel shared, added to WMDA)', fb: 'Facebook' };
+  const where = [p.ig && 'Instagram Reel', p.story && 'Story', p.fb && 'Facebook', p.yt && 'YouTube Short'].filter(Boolean).join(' · ');
+  const label = { ig: 'Instagram Reel', story: 'Story (Reel shared, added to WMDA)', fb: 'Facebook', yt: 'YouTube Short' };
   el.innerHTML = `<div class="meta">${nice(p.date)} · ${p.time} · ${where}</div>
     <div class="hook">${esc(p.hook)}</div>
     <video controls playsinline preload="none" src="${p.video}#t=0.5"></video>
-    <div class="row"><button class="c">Copy caption</button><a class="btn" href="${p.video}" download>Download video</a><button class="primary s">Share video</button></div>
-    <details><summary>Show caption</summary><pre>${esc(p.cap)}</pre></details>
+    <div class="row">${p.cap ? '<button class="c">Copy caption</button>' : ''}<a class="btn" href="${p.video}" download>Download video</a><button class="primary s">Share video</button></div>
+    ${p.cap ? `<details><summary>Show caption</summary><pre>${esc(p.cap)}</pre></details>` : ''}
+    ${p.yt ? `<div class="meta" style="margin-top:12px">YouTube Short · ${p.yt_time} · playlists: ${p.yt_lists.map(esc).join(' + ')}</div>
+    <div class="row"><button class="yt1">Copy title</button><button class="yt2">Copy description</button></div>
+    <details><summary>Show YouTube title and description</summary><pre>${esc(p.yt_title)}\n\n${esc(p.yt_desc)}</pre></details>` : ''}
     ${tasks(p).map((t) => `<label class="posted"><input type="checkbox" data-t="${t}" ${m[t][p.id] ? 'checked' : ''}> ${label[t]}: posted or scheduled</label>`).join('')}`;
-  el.querySelector('.c').onclick = () => copy(p.cap, 'Caption');
+  if (p.cap) el.querySelector('.c').onclick = () => copy(p.cap, 'Caption');
+  if (p.yt) { el.querySelector('.yt1').onclick = () => copy(p.yt_title, 'Title'); el.querySelector('.yt2').onclick = () => copy(p.yt_desc, 'Description'); }
   el.querySelector('.s').onclick = (e) => share(p, e.target);
   el.querySelectorAll('input').forEach((i) => i.onchange = (e) => {
     const t = e.target.dataset.t; const s = store.get(t);
@@ -162,7 +185,7 @@ function render() {
   const next = POSTS.filter((p) => p.date > todayStr);
   const done = POSTS.filter((p) => p.date < todayStr && isDone(p, m)).reverse();
   if (late.length) section(`Catch up (${late.length})`, late, m, '');
-  section('Today', now, m, 'Nothing for Instagram or Facebook today.');
+  section('Today', now, m, 'Nothing to post by hand today.');
   section('Coming up', next, m, 'Nothing scheduled yet.');
   // finished clips stay here (untick one to move it back to Catch up)
   if (done.length) section(`Done (${done.length}) · untick to bring one back`, done, m, '');
