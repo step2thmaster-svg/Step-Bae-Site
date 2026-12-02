@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/watch", "destination": "/watch.html" },
+    { "source": "/videos", "destination": "/watch.html" },
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/privacy", "destination": "/privacy.html" }
+  ]
+}

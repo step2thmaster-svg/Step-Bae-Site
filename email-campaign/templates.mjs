@@ -139,23 +139,23 @@ export function special(e) {
     notes: meta(e),
     rows: [
       header(false, e),
-      row(eyebrow(`November · ${e.eyebrow}`) + headline(e.headline), '30px 36px 18px'),
+      row(eyebrow(e.eyebrow) + headline(e.headline), '30px 36px 18px'),
       row(image(...e.image, e.caption)),
       row(body([`Hi Dr. {{LastName}},`, ...e.intro]), '24px 36px 4px'),
       row(checks(e.points), '0 36px 10px'),
       row(
         `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
         <td align="center" style="background-color:${C.ink}; padding:24px 22px 26px; font-family:${serif};">
-          ${eyebrow('This month only · for new practices', C.gold)}
+          ${eyebrow('Through January · for new practices', C.gold)}
           <p style="margin:0 0 6px; font-size:22px; line-height:1.35; color:#ffffff;">${fill(e.offer)}</p>
-          <p style="margin:0 0 20px; font-size:14px; color:#bdbdbd;">${e.terms ?? '10 business days &middot; 5-year warranty &middot; through Nov 30'}</p>
+          <p style="margin:0 0 20px; font-size:14px; color:#bdbdbd;">${e.terms ?? '10 business days &middot; through Jan 31'}</p>
           ${button(e.cta, e.href ?? '/partnership.html')}
           <p style="margin:14px 0 0; font-size:14px; color:#bdbdbd;">Or just reply &ldquo;yes&rdquo; and we&rsquo;ll set up your account.</p>
         </td></tr></table>`,
         '14px 36px 8px',
       ),
       quote(e.quote),
-      signature(e.ps ?? 'We accept scans from every intraoral scanner, including iTero, 3Shape TRIOS, Medit and Primescan. Connecting takes about 5 minutes, and we&rsquo;ll walk you through it.', e),
+      signature(e.ps ?? 'Practices that send us cases every month get more than great work: a direct line to the technician who builds them, and a retainer where every $2,500 deposit becomes $2,600 of lab credit. Top up once a month and that&rsquo;s $1,200 a year back.', e),
       footer(undefined, e),
     ],
   })

@@ -33,6 +33,9 @@ export async function sendForm(form, subject, formName, { quiet = false } = {}) 
     keepalive: quiet,
   })
   if (!res.ok) throw new Error(res.statusText)
+  // a finished form is a lead: Google Analytics records it, and Google Ads imports it as a conversion.
+  // Unfinished chat forms (quiet) are not counted.
+  if (!quiet) window.gtag?.('event', 'generate_lead', { form_name: formName })
   return true
 }
 

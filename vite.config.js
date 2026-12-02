@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   // six pages: home, About, the Craftsmanship gallery, Dentist Partnership, Consultation and Insights,
-  // plus the article page that shows one Insights post, and the privacy policy
+  // plus the article page that shows one Insights post, the privacy policy, the terms and the WMDA video library (Watch)
   build: {
     rollupOptions: {
       input: {
@@ -18,6 +18,8 @@ export default defineConfig({
         insights: resolve(import.meta.dirname, 'insights.html'),
         article: resolve(import.meta.dirname, 'article.html'),
         privacy: resolve(import.meta.dirname, 'privacy.html'),
+        terms: resolve(import.meta.dirname, 'terms.html'),
+        watch: resolve(import.meta.dirname, 'watch.html'),
       },
     },
   },

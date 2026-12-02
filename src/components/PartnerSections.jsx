@@ -39,7 +39,7 @@ const reasons = [
   ['Matched to your patient', 'Shade, texture and form are matched to the patient’s own teeth and face, not just to a shade tab.'],
   ['Planned before it’s made', 'Complex and esthetic cases are planned with you first, so the result is predictable and remakes are rare.'],
   ['Always learning, always sharing', `We keep learning and pass it on: more than 70 lectures and hands-on courses for fellow technicians and dentists, and ${articles.length} articles in dental journals.`],
-  ['Fits your workflow', 'We accept scans from every intraoral scanner, including iTero, 3Shape TRIOS, Medit and Primescan.'],
+  ['A digital dental lab for your workflow', 'We accept scans from every intraoral scanner, including iTero, 3Shape TRIOS, Medit and Primescan.'],
 ]
 
 export function Reasons() {
@@ -74,21 +74,21 @@ const restorations = [
   },
   {
     title: 'Anterior Crowns',
-    text: 'Layered zirconia or pressed lithium disilicate, with depth of color and surface texture matched to the neighboring teeth.',
+    text: 'Pressed lithium disilicate or layered ceramic, with depth of color and surface texture matched to the neighboring teeth.',
     image: '/images/insights/shade-match-zirconia-gc-initial.jpg',
     href: '/article.html?p=zirconia-vs-layered-ceramic',
   },
   {
     title: 'Posterior Crowns & Bridges',
     subject: 'Posterior Crowns', // keeps the card's link on one line
-    text: 'Monolithic or layered zirconia, chosen for the bite and the esthetic demands of each case.',
+    text: 'Full zirconia crowns and bridges that seat without adjusting, with perfect contacts every time.',
     image: '/images/case-posterior-bridge.jpg',
     position: 'object-right',
     href: '/article.html?p=posterior-crowns-and-bridges',
   },
   {
     title: 'Implant & All-on-X',
-    text: 'Single implant crowns through full-arch bridges, with natural-looking pink ceramic gingiva.',
+    text: 'Our implant lab makes single implant crowns through full-arch All-on-X bridges, with natural-looking pink ceramic gingiva.',
     image: '/images/case-all-on-x.jpg',
     href: '/article.html?p=implant-crowns-and-all-on-x',
   },
@@ -104,7 +104,7 @@ export function Restorations() {
   return (
     <section id="restorations" data-chat-topic="partner-restorations" className="scroll-mt-20 bg-ink px-6 py-16 lg:px-12">
       <div className="mx-auto max-w-[1200px]">
-        <p className="text-center text-[12px] font-semibold tracking-[0.3em] text-gold">WHAT WE MAKE</p>
+        <p className="text-center text-[12px] font-semibold tracking-[0.3em] text-gold">OUR DENTAL LAB SERVICES</p>
         <h2 className="mt-3 text-center font-display text-[36px] font-medium leading-tight text-white md:text-[42px]">
           Restorations, <em className="font-normal text-gold">Handcrafted</em>
         </h2>

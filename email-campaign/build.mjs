@@ -8,14 +8,15 @@ import { fileURLToPath } from 'node:url'
 import { special, letter, insights, event } from './templates.mjs'
 
 // ---- the November campaign (layout: special) ------------------------------------------------------------------------
-// Step's decisions: 15% off the first case of each theme; sends shifted one week; from info@stepbae.com.
+// Step's decisions: 15% off the first case of each theme, through Jan 31, 2027; launch Nov 17, 2026; from info@stepbae.com.
+// Posterior = full zirconia (our best seller); don't promote layered zirconia. The 5-year warranty is a selling point again (Step, Nov 16).
 
 const campaign = [
   {
     file: 'campaign-1-november',
-    send: 'Wed Nov 11',
+    send: 'Mon Nov 23 + Tue Nov 24 (two halves)',
     subjects: ['Your cases deserve more than a production lab', 'Dr. {{LastName}}, 15% off your first case with STEPBAE Dental Lab'],
-    preheader: '15% off your first case this November. Perfect contacts, the best veneers, predictable posterior work.',
+    preheader: '15% off your first case through January. Perfect contacts, the best veneers, predictable posterior work.',
     eyebrow: 'New Practice Special',
     headline: 'Your cases deserve more than a production lab.',
     image: ['/images/case-anterior-veneers.jpg', 'Two upper central incisors restored with natural layered ceramic'],
@@ -24,7 +25,7 @@ const campaign = [
     points: [
       ['Contacts that are right every time', 'perfect, accurate mesial and distal contacts on every crown, so you’re not adjusting chairside'],
       ['The best veneers you’ll place', 'feldspathic layered on a refractory model or pressed lithium disilicate, thin and lifelike, matched to your patient'],
-      ['Predictable posterior work', 'monolithic or layered zirconia chosen for the bite, backed by a 5-year warranty'],
+      ['Predictable posterior work', 'full zirconia crowns that seat without adjusting, with perfect contacts, backed by a 5-year warranty'],
     ],
     offer: '15% off your first case',
     cta: 'Send My First Case',
@@ -32,21 +33,21 @@ const campaign = [
   },
   {
     file: 'campaign-2-posterior',
-    send: 'Mon Nov 16',
+    send: 'Tue Dec 1 + Wed Dec 2 (two halves)',
     subjects: ['Posterior crowns that seat the first time', 'Dr. {{LastName}}, how much chair time goes to adjusting crowns?'],
-    preheader: '15% off your first posterior crown or bridge. Monolithic or layered zirconia, chosen for the bite.',
+    preheader: '15% off your first posterior crown or bridge. Full zirconia that seats the first time.',
     eyebrow: 'Posterior Special',
     headline: 'Posterior work that seats the first time, every time.',
     image: ['/images/case-posterior-bridge.jpg', 'Four handmade posterior crowns on a stone model, with natural cusps and grooves'],
     caption: 'Cusps and grooves built in, not ground in afterward.',
     intro: [
       'A crown that’s a little high or a contact that’s a little open costs you chair time and your patient’s confidence. At STEPBAE Dental Lab, our team builds posterior work so that doesn’t happen.',
-      'We choose the material for the bite and build the anatomy in from the start, so your crowns go in without adjusting.',
+      'Our full zirconia crowns are built with the anatomy, contacts and bite in from the start, so they go in without adjusting.',
     ],
     points: [
       ['Perfect contacts, every time', 'accurate mesial and distal contacts on every crown, with no chairside adjusting'],
       ['A bite that works', 'occlusion built in, with no interferences in lateral and protrusive movements'],
-      ['Strength you can rely on', 'monolithic zirconia for molars, heavy bites and grinders. Nothing to chip.'],
+      ['Strength you can rely on', 'full zirconia for molars, heavy bites and grinders. Nothing to chip.'],
       ['Bridges built to last', 'strong connectors and cleansable, convex pontics, backed by a 5-year warranty'],
     ],
     offer: '15% off your first posterior crown or bridge',
@@ -55,7 +56,7 @@ const campaign = [
   },
   {
     file: 'campaign-3-all-on-x',
-    send: 'Fri Nov 20',
+    send: 'Tue Dec 8 + Wed Dec 9 (two halves)',
     subjects: ['All-on-X that doesn’t look like plastic', 'Dr. {{LastName}}, your next full-arch case'],
     preheader: '15% off your first All-on-X case. Planned from the smile back, with hand-layered pink ceramic.',
     eyebrow: 'All-on-X Special',
@@ -73,13 +74,13 @@ const campaign = [
       ['Implant crowns that fit perfectly', 'screw-retained zirconia on a titanium base, with a natural emergence profile'],
     ],
     offer: '15% off your first All-on-X case',
-    terms: '5-year warranty &middot; through Nov 30',
+    terms: 'Through Jan 31',
     cta: 'Plan My All-on-X Case',
     quote: ['What sets STEPBAE apart is the relationship that we built over the years. When I have a question about a complex case, I get a prompt answer from the technician, who is proficient. It’s like having a reliable partner.', 'Dr. Brandon O’Neal, DMD · Alpharetta, GA'],
   },
   {
     file: 'campaign-4-wax-up',
-    send: 'Tue Nov 24',
+    send: 'Tue Dec 15 + Wed Dec 16 (two halves)',
     subjects: ['Let your patient see the smile before they say yes', 'Dr. {{LastName}}, a tool for case acceptance'],
     preheader: '15% off your first diagnostic wax-up. It sells the case, then becomes your prep guide.',
     eyebrow: 'Diagnostic Wax-up Special',
@@ -93,7 +94,7 @@ const campaign = [
       ['No surprises at delivery', 'the same design becomes the provisionals, then the final'],
     ],
     offer: '15% off your first diagnostic wax-up',
-    terms: 'Through Nov 30',
+    terms: 'Through Jan 31',
     cta: 'Request a Wax-up',
     quote: null,
   },
@@ -110,10 +111,11 @@ const samples = [
     paras: [
       'Thank you for giving STEPBAE Dental Lab a try. Our team is looking forward to your first case.',
       'Your <strong>15% discount</strong> is set for that first case. To get started, just tell us which intraoral scanner your office uses (we accept them all, including iTero, 3Shape TRIOS, Medit and Primescan) and we’ll send the connection steps. It takes about 5 minutes, and you only do it once.',
+      'Then add your payment method through our secure Stripe link: <a href="https://billing.stripe.com/p/login/4gM7sL6In13vaqggKoeUU00" style="color:#a9813f">add your bank account or card</a>. Enter your billing email, click the sign-in link Stripe sends you, and choose <strong>Add payment method</strong>. A bank account (ACH) has no fee, and so does a debit card. Credit cards add 3%. It takes about 2 minutes, and we never see your full bank or card numbers.',
       'If you have a case coming up, send us a note about it first. We’re happy to talk through the shade, the prep or the plan before anything is made.',
     ],
     cta: ['Connect Your Scanner', '/partnership.html#portals'],
-    ps: 'Standard turnaround is 10 business days from the day we receive your case, and every restoration has a 5-year warranty.',
+    ps: 'If your office sends cases every month, ask about our retainer: every $2,500 deposit becomes $2,600 of lab credit, and you never handle a payment per case.',
     why: 'you asked to start working with STEPBAE Dental Lab',
   }],
   // letter: Mark's warm outreach to a dentist Step already knows
@@ -123,7 +125,7 @@ const samples = [
     preheader: 'A quick note from Step at STEPBAE Dental Lab.',
     paras: [
       'It was great meeting you at [[the course / event]]. I’ve been thinking about [[something you discussed]].',
-      'I wanted to let you know that STEPBAE Dental Lab is taking on a few new practices this November, with 15% off the first case. If you have an anterior, posterior or All-on-X case coming up where the details really matter, I’d love for our team to make it for you.',
+      'I wanted to let you know that STEPBAE Dental Lab is taking on a few new practices, with 15% off the first case through January. If you have an anterior, posterior or All-on-X case coming up where the details really matter, I’d love for our team to make it for you.',
       'Either way, it would be good to catch up. Just reply here.',
     ],
     cta: null,

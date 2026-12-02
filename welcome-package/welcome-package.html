@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>STEPBAE Dental Lab · Welcome Package</title>
+<style>
+@font-face { font-family: 'Cormorant'; src: url('file:///Users/stepbae/Movies/STEPBAE-WMDA-2016/c12/fonts/CormorantGaramond-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: 'Cormorant'; src: url('file:///Users/stepbae/Movies/STEPBAE-WMDA-2016/c12/fonts/CormorantGaramond-SemiBold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Mont'; src: url('file:///Users/stepbae/Movies/STEPBAE-WMDA-2016/c12/fonts/Montserrat-SemiBold.ttf'); font-weight: 600; }
+@font-face { font-family: 'Mont'; src: url('file:///Users/stepbae/Movies/STEPBAE-WMDA-2016/c12/fonts/Montserrat-Bold.ttf'); font-weight: 700; }
+
+:root { --ink: #141210; --gold: #d4a868; --golddk: #a9813f; --paper: #fbfaf7; --line: #e4ddd0; --mute: #6c655c; }
+@page { size: letter; margin: 0.7in 0.8in 0.75in;
+  @bottom-left { content: "STEPBAE DENTAL LAB"; font: 600 7pt 'Mont'; letter-spacing: 2.5pt; color: #a9813f; }
+  @bottom-right { content: counter(page); font: 600 8pt 'Mont'; color: #a9813f; } }
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: 'Cormorant', Georgia, serif; font-weight: 500; font-size: 12.5pt; line-height: 1.42; color: #1d1a17; }
+strong { font-weight: 700; }
+.label { font: 700 7.5pt 'Mont'; letter-spacing: 2.6pt; text-transform: uppercase; color: var(--golddk); margin: 0 0 6pt; }
+h1 { font-weight: 500; font-size: 30pt; line-height: 1.08; margin: 0 0 14pt; letter-spacing: .3pt; }
+h2 { font-weight: 700; font-size: 15pt; margin: 18pt 0 5pt; }
+h3 { font: 700 8pt 'Mont'; letter-spacing: 1.8pt; text-transform: uppercase; color: var(--golddk); margin: 14pt 0 4pt; }
+p { margin: 0 0 8pt; }
+ul, ol { margin: 0 0 8pt; padding-left: 16pt; }
+li { margin: 0 0 3pt; }
+.rule { width: 54pt; height: 1.5pt; background: var(--gold); margin: 0 0 16pt; }
+.page { break-before: page; }
+
+/* cover */
+.cover { height: 11in; background: var(--ink); color: #fff; position: relative; overflow: hidden; padding: 1.15in 0.95in; }
+.cover .mark { font-size: 46pt; letter-spacing: 13pt; line-height: 1; }
+.cover .sub { font: 600 11pt 'Mont'; letter-spacing: 7pt; color: var(--gold); margin-top: 12pt; }
+.cover .crule { width: 70pt; height: 1.5pt; background: var(--gold); margin: 30pt 0 26pt; }
+.cover .title { font-size: 34pt; line-height: 1.1; }
+.cover .tag { font-size: 15pt; color: #e8e1d4; margin-top: 10pt; }
+.cover .photo { position: absolute; left: 0; right: 0; top: 4.75in; height: 2.9in;
+  background: url('cover-photo.jpg') center / 100% auto no-repeat; }
+.cover .for { position: absolute; left: .95in; right: .95in; bottom: .85in; font: 600 8pt 'Mont'; letter-spacing: 2.5pt; color: var(--gold); }
+.cover .for .blank { display: inline-block; width: 3.3in; border-bottom: 1px solid #6b5f4c; margin-left: 8pt; }
+.cover .url { position: absolute; right: .95in; bottom: .85in; font: 700 8pt 'Mont'; letter-spacing: 2pt; color: #fff; }
+
+/* letter */
+.sign { margin-top: 18pt; }
+.sign .n { font-weight: 700; font-size: 14pt; }
+.sign .t { font: 600 7.5pt 'Mont'; letter-spacing: 1.8pt; color: var(--mute); text-transform: uppercase; }
+.proof { background: var(--ink); color: #fff; padding: 16pt 20pt; margin-top: 22pt; }
+.proof .label { color: var(--gold); }
+.proof ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 22pt; }
+.proof li { padding-left: 14pt; position: relative; margin-bottom: 7pt; break-inside: avoid; }
+.proof li:before { content: ''; position: absolute; left: 0; top: 7pt; width: 6pt; height: 1.5pt; background: var(--gold); }
+
+/* steps */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; margin: 6pt 0 18pt; }
+.step { border-top: 1.5pt solid var(--gold); padding-top: 7pt; font-size: 11.5pt; line-height: 1.3; }
+.step .num { font: 700 18pt 'Cormorant'; color: var(--golddk); }
+.step b { display: block; font: 700 7.5pt 'Mont'; letter-spacing: 1.4pt; text-transform: uppercase; margin: 2pt 0 4pt; }
+.portals { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt 14pt; }
+.portal { border: 1px solid var(--line); background: var(--paper); padding: 9pt 12pt 6pt; font-size: 11pt; line-height: 1.3; }
+.pname { font-weight: 700; font-size: 13.5pt; }
+.pwhere { font: 600 6.5pt 'Mont'; letter-spacing: 1.6pt; color: var(--golddk); margin-bottom: 4pt; }
+.portal ol { padding-left: 14pt; margin: 0 0 4pt; }
+.note { border-left: 2pt solid var(--gold); padding: 6pt 0 6pt 12pt; margin: 12pt 0 0; font-size: 11.5pt; }
+
+/* quick card */
+.card { border: 1.5pt solid var(--ink); padding: 16pt 20pt 10pt; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22pt; }
+.check { list-style: none; padding: 0; }
+.check li { padding-left: 16pt; position: relative; font-size: 11.5pt; margin-bottom: 3.5pt; line-height: 1.28; }
+.check li:before { content: ''; position: absolute; left: 0; top: 3pt; width: 8pt; height: 8pt; border: 1px solid var(--golddk); }
+.warn { background: var(--paper); border: 1px solid var(--line); padding: 7pt 10pt; font-size: 11pt; margin: 4pt 0 8pt; line-height: 1.3; }
+
+/* payment */
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; margin: 8pt 0 6pt; }
+.opt { border: 1px solid var(--line); padding: 12pt 14pt 6pt; font-size: 11.5pt; line-height: 1.32; }
+.opt.gold { border: 1.5pt solid var(--gold); background: #fdf9f1; }
+.opt .big { font-size: 22pt; line-height: 1.05; margin: 2pt 0 6pt; }
+.opt .big span { color: var(--golddk); }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12pt; margin-top: 6pt; }
+.how { padding-left: 15pt; margin: 0 0 6pt; } .how li { margin-bottom: 4pt; }
+.fact { border-top: 1.5pt solid var(--gold); padding-top: 6pt; font-size: 11.2pt; line-height: 1.3; }
+.fact .k { font-size: 19pt; line-height: 1.1; }
+
+.paybox { margin-top: 8pt; border: 1pt solid var(--gold); padding: 9pt 12pt 6pt; font-size: 10.5pt; line-height: 1.35; }
+.paybox .how { margin: 4pt 0 4pt; padding-left: 14pt; }
+.paybox p { margin: 2pt 0; font-size: 10pt; color: #6c655c; }
+/* form */
+.form .row { display: flex; gap: 14pt; margin-bottom: 8pt; }
+.f { flex: 1; }
+.f .l { font: 600 6.8pt 'Mont'; letter-spacing: 1.5pt; text-transform: uppercase; color: var(--mute); }
+.f .line { border-bottom: 1px solid #9c9387; height: 19pt; }
+.boxes { font-size: 11.5pt; margin: 3pt 0 10pt; }
+.boxes span { margin-right: 16pt; white-space: nowrap; }
+.boxes span:before { content: ''; display: inline-block; width: 8pt; height: 8pt; border: 1px solid #555; margin-right: 5pt; vertical-align: -.5pt; }
+.agree { background: var(--paper); border: 1px solid var(--line); padding: 10pt 13pt; font-size: 11.3pt; line-height: 1.33; margin: 6pt 0 12pt; }
+
+/* terms */
+.terms { font-size: 10.6pt; line-height: 1.36; }
+.terms h3 { font: 700 12.5pt 'Cormorant'; letter-spacing: 0; text-transform: none; color: #1d1a17; margin: 12pt 0 3pt; break-after: avoid; }
+.terms p, .terms li { break-inside: avoid; }
+.foot { margin-top: 22pt; font: 600 7.5pt 'Mont'; letter-spacing: 1.6pt; color: var(--mute); }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<section class="cover">
+  <div class="mark">STEPBAE</div>
+  <div class="sub">DENTAL LAB</div>
+  <div class="crule"></div>
+  <div class="title">Welcome to<br>STEPBAE Dental Lab</div>
+  <div class="tag">Handmade restorations. Perfect contacts, every time.</div>
+  <div class="photo"></div>
+  <div class="for">PREPARED FOR <span class="blank"></span></div>
+  <div class="url">STEPBAE.COM</div>
+</section>
+
+<!-- 2. Letter -->
+<section class="page">
+  <div class="label">Welcome</div>
+  <h1>We're glad you're here.</h1>
+  <div class="rule"></div>
+  <p>Dear Doctor,</p>
+  <p>Thank you for trusting STEPBAE Dental Lab with your patients.</p>
+  <p>STEPBAE is a team of highly trained technicians led by master ceramist Step Bae, CDT, DTG. Every restoration we make is handmade, and every one is held to the same standard: it seats the first time, with perfect mesial and distal contacts and no chairside adjusting.</p>
+  <p>This package has everything you need to start: how to connect your scanner, what goes on each Rx, how payment works, and our terms and conditions. Keep the quick-reference card on page 4 by your scanner. It's the fastest way to make sure every case comes back right.</p>
+  <p><strong>Your first case is 15% off.</strong> If you have one coming up, email us before you scan. We're happy to talk through the shade, the prep or the plan before anything is made.</p>
+  <p>We look forward to working with you.</p>
+  <div class="sign">
+    <div class="n">Step Bae, CDT, DTG</div>
+    <div class="t">Master Ceramist · STEPBAE Dental Lab</div>
+  </div>
+  <div class="proof">
+    <div class="label">What you can count on</div>
+    <ul>
+      <li><strong>Perfect mesial and distal contacts, every time.</strong> No chairside adjusting.</li>
+      <li><strong>The best veneers you'll place.</strong> Layered by hand for natural depth and life.</li>
+      <li><strong>All-on-X done right.</strong> Full arches that come back esthetic, functional and ready to deliver.</li>
+      <li><strong>Predictable posterior work.</strong> Accurate occlusion and contacts, crowns that fit.</li>
+      <li><strong>10 business days</strong> standard turnaround from a complete case.</li>
+      <li><strong>5-year warranty</strong> on every restoration made under our protocols.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3. Getting started -->
+<section class="page">
+  <div class="label">Getting started</div>
+  <h1>Your first case in three steps.</h1>
+  <div class="rule"></div>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><b>Open your account</b>Fill in the 2-minute form on page 6, then add your bank account or card through the secure link we email you.</div>
+    <div class="step"><div class="num">2</div><b>Connect your scanner</b>Add STEPBAE as your lab in your scanner's portal (below). About 5 minutes, once.</div>
+    <div class="step"><div class="num">3</div><b>Send your case</b>Scan, fill in the Rx (checklist on page 4) and choose STEPBAE. We email you when it's accepted, and it ships in 10 business days.</div>
+  </div>
+  <h2>Find us in your portal</h2>
+  <p>We accept every intraoral scanner. Search for STEPBAE in your portal. If we don't come up, email info@stepbae.com and we'll invite you directly. Another scanner? Send STL or PLY files with the Rx.</p>
+  <div class="portals"><div class="portal"><div class="pname">iTero</div><div class="pwhere">MYITERO</div><ol><li>Sign in to MyiTero on the web or on your scanner.</li><li>Open Settings, then the Labs list.</li><li>Search for STEPBAE and add us as a lab.</li><li>Choose STEPBAE as the lab when you send an order.</li></ol></div><div class="portal"><div class="pname">3Shape TRIOS</div><div class="pwhere">3SHAPE UNITE OR COMMUNICATE</div><ol><li>Sign in to 3Shape Unite or 3Shape Communicate.</li><li>Open Connections and choose Add connection.</li><li>Search for STEPBAE or enter info@stepbae.com, then send the request.</li><li>Once we accept, pick STEPBAE as the lab in your order form.</li></ol></div><div class="portal"><div class="pname">Medit</div><div class="pwhere">MEDIT LINK</div><ol><li>Sign in to Medit Link.</li><li>Open Partners and choose Add partner.</li><li>Search for STEPBAE or enter info@stepbae.com, then send the request.</li><li>Once we accept, select STEPBAE when you send a case.</li></ol></div><div class="portal"><div class="pname">Primescan / CEREC</div><div class="pwhere">DENTSPLY SIRONA CONNECT CASE CENTER</div><ol><li>Sign in to the Connect Case Center.</li><li>Open the lab search.</li><li>Search for STEPBAE and add us to your labs.</li><li>Choose STEPBAE as the lab when you submit a case.</li></ol></div></div>
+  <div class="note"><strong>Using DS Core?</strong> Export the <strong>.DXD files</strong> so we can open the case in exocad. To carry over your margin lines, mark them in DS Core before you submit.</div>
+</section>
+
+<!-- 4. Quick reference -->
+<section class="page">
+  <div class="label">Keep by your scanner</div>
+  <h1>Every case, every time.</h1>
+  <div class="rule"></div>
+  <div class="card">
+    <div class="cols">
+      <div>
+        <h3 style="margin-top:0">On every Rx</h3>
+        <ul class="check">
+          <li>Patient name or ID</li>
+          <li>Tooth numbers</li>
+          <li>Restoration type and material, or "lab's choice"</li>
+          <li>Final shade <strong>and stump shade</strong></li>
+          <li>Due date, if sooner than 10 business days</li>
+          <li>Special instructions: contacts, occlusion, pontic design, characterization</li>
+        </ul>
+        <div class="warn">Everything goes on the Rx in your scanner software, not in a later email or call.</div>
+        <h3>In every scan</h3>
+        <ul class="check">
+          <li>Clear, visible margins all the way around, retracted where needed</li>
+          <li>A correct bite registration</li>
+          <li>The full arch and the opposing arch, not just 3–4 teeth</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Anterior and veneers: add</h3>
+        <ul class="check">
+          <li>A scan of the pre-op teeth, the provisionals, or an approved wax-up</li>
+          <li>The stump shade</li>
+          <li>Shade photos with the shade tab in frame, in neutral light, unfiltered</li>
+          <li>A full-face smile photo and a retracted photo</li>
+        </ul>
+        <div class="warn">Without a pre-op, provisional or wax-up scan and a stump shade, shade and position aren't covered by the warranty.</div>
+        <h3>Implants: add</h3>
+        <ul class="check">
+          <li>A scan with the scan body</li>
+          <li>A separate scan of the gingival emergence, healing abutment out</li>
+          <li>Implant system, platform and diameter on the Rx</li>
+        </ul>
+        <h3>All-on-X, full arch, 6+ anterior units</h3>
+        <ul class="check">
+          <li>Call or email us <strong>before</strong> you send. We set the plan together.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p style="margin-top:12pt; font-size:11.5pt">Missing something? We put the case on hold and contact you right away. The 10-day clock starts once we have everything.</p>
+</section>
+
+<!-- 5. Payment, turnaround, warranty -->
+<section class="page">
+  <div class="label">How it works</div>
+  <h1>Payment, timing and our warranty.</h1>
+  <div class="rule"></div>
+  <p>Payment is taken in full when we accept a case. <strong>Bank transfer (ACH) is our default</strong>, with no added fee, and so are debit cards. Credit cards add a 3% surcharge. Choose the option that fits your office:</p>
+  <div class="opts">
+    <div class="opt">
+      <div class="label">Option A</div>
+      <div class="big">Pay per case</div>
+      <p>Your payment method on file is charged the full case fee when we confirm the case is accepted.</p>
+    </div>
+    <div class="opt gold">
+      <div class="label">Option B · Retainer</div>
+      <div class="big">Deposit $2,500,<br><span>get $2,600 of credit</span></div>
+      <ol class="how">
+        <li>We charge $2,500 and add <strong>$2,600</strong> of credit. That's $100 of free lab work.</li>
+        <li>Each case comes out of your credit. No charge per case.</li>
+        <li>Below $700, we <strong>automatically</strong> add another $2,500 deposit ($2,600 credit) and email the receipt. Your cases never wait on a payment.</li>
+      </ol>
+      <p style="font-size:10.5pt; color:#6c655c">Automatic top-ups are part of the retainer. Unused deposits are refunded if you close your account.</p>
+    </div>
+  </div>
+  <div class="facts">
+    <div class="fact"><div class="k">10 business days</div>Standard turnaround from a complete case, not counting shipping. Rush? Ask us before you send.</div>
+    <div class="fact"><div class="k">Digital only</div>Every intraoral scanner, no physical impressions. Prepaid shipping labels are available when something must be shipped to us (added to the invoice).</div>
+    <div class="fact"><div class="k">5-year warranty</div>From the ship date, on every restoration made under our protocols.</div>
+  </div>
+  <h2>Our 5-year warranty</h2>
+  <p>If a restoration breaks, fractures, chips or debonds under normal function because of how we made it, we remake it at no charge. Covered remakes go to the front of the line.</p>
+  <p><strong>To make a claim:</strong> email info@stepbae.com with the patient name or ID, the case number and photos, then send a new scan. Section 10 of the terms lists what the warranty doesn't cover. Remakes outside the warranty are quoted case by case, and nothing is remade until you approve the quote.</p>
+  <p><strong>Before you seat:</strong> check fit, contacts, occlusion and shade. If something isn't right, don't seat it. Call us and we'll make it right.</p>
+</section>
+
+<!-- 6. Account form -->
+<section class="page form">
+  <div class="label">Account setup</div>
+  <h1>Open your account.</h1>
+  <div class="rule"></div>
+  <p style="font-size:11.5pt">Takes about 2 minutes. Email a photo or scan of this page to <strong>info@stepbae.com</strong>, or reply to our welcome email with the same details. Please don't write bank or card numbers here.</p>
+  <div class="row"><div class="f"><div class="l">Practice name</div><div class="line"></div></div></div>
+  <div class="row"><div class="f"><div class="l">Address (where we ship your cases)</div><div class="line"></div></div></div>
+  <div class="row"><div class="f"><div class="l">Dentist(s)</div><div class="line"></div></div></div>
+  <div class="row"><div class="f"><div class="l">Main contact</div><div class="line"></div></div><div class="f"><div class="l">Phone</div><div class="line"></div></div></div>
+  <div class="row"><div class="f"><div class="l">Email</div><div class="line"></div></div><div class="f"><div class="l">Billing email (if different)</div><div class="line"></div></div></div>
+  <div class="f"><div class="l">Your scanner</div></div>
+  <div class="boxes"><span>iTero</span><span>3Shape TRIOS</span><span>Medit</span><span>Primescan / CEREC / DS Core</span><span>Other: ________</span></div>
+  <div class="f"><div class="l">How you'd like to pay</div></div>
+  <div class="boxes"><span>Pay per case</span><span>Retainer: $2,500 deposit = $2,600 credit, automatic top-up below $700</span></div>
+  <div class="f"><div class="l">Payment method</div></div>
+  <div class="boxes"><span>Bank transfer / ACH (default, no fee)</span><span>Debit card (no fee)</span><span>Credit card (+3%)</span></div>
+  <div class="agree">I have read and agree to the STEPBAE Dental Lab Terms and Conditions in this package. I authorize STEPBAE Dental Lab to charge my payment method on file as described in section 9: the full case fee when a case is accepted or, if I chose the retainer, a $2,500 deposit now and an automatic $2,500 top-up whenever my credit drops below $700.</div>
+  <div class="row"><div class="f"><div class="l">Name</div><div class="line"></div></div><div class="f" style="flex:1.4"><div class="l">Signature</div><div class="line"></div></div><div class="f"><div class="l">Date</div><div class="line"></div></div></div>
+  <div class="paybox">
+    <div class="label">Adding your payment method · about 2 minutes</div>
+    <ol class="how">
+      <li>We email you a secure link from <strong>Stripe</strong>, our payment processor. Open it and enter your billing email.</li>
+      <li>Click the sign-in link Stripe sends to that email.</li>
+      <li>Choose <strong>Add payment method</strong>. For a bank account (ACH, no fee), pick your bank and log in. You can also add a debit card (no fee) or a credit card (+3%).</li>
+    </ol>
+    <p>Stripe holds your details securely; we never see your full bank or card numbers. We'll email you once it's on file.</p>
+  </div>
+</section>
+
+<!-- 7. Terms -->
+<section class="page terms">
+  <div class="label">Terms and conditions</div>
+  <h1>STEPBAE Dental Lab<br>Terms and Conditions</h1>
+  <div class="rule"></div>
+  <p style="font: 600 7.5pt 'Mont'; letter-spacing: 1.5pt; color: #6c655c;">EFFECTIVE November 16, 2026</p>
+  <p>These terms apply to every case a practice sends to STEPBAE Dental Lab. Sending a case means you accept them. We keep them short and clear so we can deliver handmade restorations that seat the first time, with perfect contacts, every time.</p>
+<h3>The short version</h3>
+<ul>
+<li><strong>Send a complete case.</strong> Clear scan, full Rx, stump shade. We take care of the rest.</li>
+<li><strong>We confirm, then we start.</strong> You get an email when your case is accepted. That's when payment is taken.</li>
+<li><strong>10 business days</strong> from a complete case to shipped.</li>
+<li><strong>Pay per case, or use a retainer.</strong> A $2,500 deposit gives $2,600 of credit and tops itself up below $700.</li>
+<li><strong>Bank transfer (ACH) is our default.</strong> Debit cards carry no fee. Credit cards add a 3% surcharge.</li>
+<li><strong>5-year warranty</strong> on every restoration made under these protocols.</li>
+<li><strong>Questions? Email info@stepbae.com.</strong> We're happy to help with any case.</li>
+</ul>
+<p>The full terms follow.</p>
+<h3>1. Opening an account</h3>
+<ul>
+<li>We set up your account before your first case. It includes the practice name, the dentists, the shipping address and a billing contact.</li>
+<li><strong>We need a payment method on file before we begin your first case.</strong> Bank transfer (ACH) is our default. You can also use a debit or credit card (section 9).</li>
+<li>You get our current fee schedule when your account opens. Prices are confirmed before work starts on any case outside the fee schedule.</li>
+</ul>
+<h3>2. Sending a case</h3>
+<p><strong>We work from digital scans only.</strong> We accept every intraoral scanner, including Primescan, iTero, 3Shape TRIOS and Medit. We do not accept physical impressions.</p>
+<p><strong>DS Core users:</strong> export the <strong>.DXD files</strong> so we can open the case in exocad. To carry over margin lines, mark them in DS Core before you submit.</p>
+<p><strong>Everything we need goes on the Rx in your scanner software, not in a later email or phone call.</strong> Every Rx includes:</p>
+<ul>
+<li>Patient name or ID</li>
+<li>Tooth numbers</li>
+<li>Restoration type and material, or "lab's choice"</li>
+<li>Final shade <strong>and stump shade</strong></li>
+<li>Implant cases: implant system, platform and diameter</li>
+<li>The due date you need, if it's sooner than standard turnaround</li>
+<li>Any special instructions (contacts, occlusion, pontic design, characterization)</li>
+</ul>
+<p><strong>We accept a case</strong> once we've reviewed the scan and Rx and confirmed we have everything we need. We email you to confirm it's accepted, and that's when payment is taken (section 9). A case starts once it's complete. If something is missing, we put the case on hold and contact you. The turnaround clock starts once we have everything.</p>
+<h3>3. Scan requirements</h3>
+<p>For crowns and bridges, a scan we can build from has:</p>
+<ul>
+<li><strong>Clear, visible margins</strong> all the way around every prep, with retraction where needed</li>
+<li><strong>A correct bite registration</strong></li>
+<li><strong>The full arch</strong>, opposing arch included, not just three or four teeth</li>
+</ul>
+<p>If a scan doesn't meet these, we'll tell you before we start and ask for a rescan. That's better than building on a guess.</p>
+<h3>4. Anterior and veneer cases</h3>
+<p>Esthetic cases need more information. Along with the Rx, send:</p>
+<ul>
+<li><strong>A scan of one of these:</strong> the pre-op teeth, the provisionals, or an approved wax-up</li>
+<li><strong>The stump shade</strong></li>
+<li><strong>Shade photos</strong> with the shade tab in frame, taken in neutral light, unfiltered and uncompressed. A phone photo with a filter or auto-adjust on can't be used for shade.</li>
+<li>A full-face smile photo and a retracted photo for midline and smile line</li>
+</ul>
+<p><strong>Without a pre-op, provisional or wax-up scan and a stump shade, the case is not covered for shade or position.</strong> A remake for shade or position on a case sent without them is billed as a new case.</p>
+<h3>5. Implant cases</h3>
+<ul>
+<li>Scan with a <strong>scan body</strong>, plus a separate scan of the <strong>gingival emergence</strong> with the healing abutment removed.</li>
+<li>Put the implant system, platform and diameter on the Rx.</li>
+<li>We work with every major implant system. Some parts take longer to order, so tell us the system early.</li>
+<li>Any implant components we order are billed at cost.</li>
+</ul>
+<h3>6. Complex cases: call us first</h3>
+<p>For <strong>All-on-X, full-arch, full-mouth and cases of 6 or more anterior units</strong>, we set the plan with you by phone or email <strong>before</strong> the case is sent. That call covers the design, the material, the try-in steps and the timeline, so the final restoration is right the first time.</p>
+<h3>7. Turnaround</h3>
+<ul>
+<li><strong>Standard turnaround is 10 business days</strong> from the day we receive a complete case. Shipping time is not included.</li>
+<li>Complex cases, multi-stage cases and try-ins follow the timeline agreed in the planning call.</li>
+<li>Rush cases: contact us before you send. We confirm rush timing case by case.</li>
+<li>Holiday closures are posted ahead of time.</li>
+</ul>
+<h3>8. Shipping</h3>
+<ul>
+<li>Finished cases ship to the address on your account.</li>
+<li>If something has to be shipped to us, we can provide <strong>prepaid shipping labels</strong>. The label cost is added to the case invoice. Shipping is not free.</li>
+<li>Once a package has been handed to the carrier, carrier delays are outside our control. We'll help track down any lost package.</li>
+</ul>
+<h3>9. Pricing and payment</h3>
+<ul>
+<li>Cases are billed at your account's fee schedule.</li>
+<li><strong>Payment is taken in full when we accept the case.</strong></li>
+</ul>
+<p><strong>Payment methods:</strong></p>
+<ul>
+<li><strong>Bank transfer (ACH) is our default</strong>, with no added fee. You connect your bank account once, through our secure signup page.</li>
+<li><strong>Debit cards:</strong> no added fee.</li>
+<li><strong>Credit cards:</strong> a <strong>3% surcharge</strong> is added to every credit card payment. It's shown before you pay and on your receipt. It never applies to bank transfers or debit cards.</li>
+<li>If a bank payment is returned, we'll ask you for another payment method before the case continues.</li>
+</ul>
+<p><strong>You choose how you pay:</strong></p>
+<p><strong>Option A: pay per case.</strong> Your payment method on file is charged the full case fee when we confirm the case is accepted.</p>
+<p><strong>Option B: retainer.</strong> Practices that send cases regularly can prepay a retainer, so you aren't charged for every case.</p>
+<ul>
+<li><strong>Every $2,500 retainer deposit adds $2,600 of credit to your account.</strong> That's $100 of free lab work every time.</li>
+<li>Each case's full fee is drawn from your credit when we accept the case.</li>
+<li><strong>Top-ups are automatic.</strong> When your credit drops below $700, we charge your payment method on file another $2,500 and add another $2,600 of credit, so your cases never wait on a payment. Automatic top-ups are part of the retainer option. We email a receipt each time.</li>
+<li>To stop top-ups, switch to pay per case or close your account with one email to info@stepbae.com. Your remaining credit stays on your account to use, or is refunded as described below.</li>
+<li>If a case costs more than your remaining credit, the credit covers what it can and your payment method on file covers the rest.</li>
+<li>You get a statement each month showing every case and your remaining credit.</li>
+<li>The retainer is not a fee. When you close your account, we refund the unused part of your deposits. The $100 bonus credits are used first and are not refundable as cash.</li>
+</ul>
+<p><strong>Both options:</strong></p>
+<ul>
+<li>If a payment is declined or returned, the case waits until payment goes through, and the turnaround clock starts then.</li>
+<li>Extra charges come up after a case is accepted only if you request changes after work begins (section 12), or if implant parts or shipping labels are added. They're charged the same way, to your payment method on file or your retainer.</li>
+<li><strong>New practices get 15% off their first case.</strong> One per practice. This is a limited-time offer and can't be combined with other offers.</li>
+</ul>
+<h3>10. Our 5-year warranty</h3>
+<p><strong>Every restoration from STEPBAE Dental Lab carries a 5-year warranty from the date we ship it</strong>, as long as the case followed these protocols.</p>
+<p><strong>What's covered:</strong> if a restoration breaks, fractures, chips or debonds under normal function because of how we made it, we remake it at no charge.</p>
+<p><strong>What's not covered:</strong></p>
+<ul>
+<li>Cases sent without the information these terms require (sections 2–6), such as missing margins, bite, stump shade or pre-op scans</li>
+<li>Problems caused by the prep, the scan or the bite registration</li>
+<li>Shade or position on anterior cases sent without what section 4 requires</li>
+<li>Trauma, accidents or parafunction (bruxism or clenching) without a night guard</li>
+<li>Restorations adjusted, re-glazed or altered outside our lab</li>
+<li>Restorations not cemented or bonded according to the material manufacturer's instructions</li>
+<li>Provisionals, try-ins and diagnostic wax-ups</li>
+<li>A change of mind on design or shade after the patient approved a try-in</li>
+<li>Chair time, the patient's costs, and implant parts or components from other suppliers</li>
+</ul>
+<p><strong>How to make a claim:</strong></p>
+<ol>
+<li>Contact us at info@stepbae.com within the warranty period. Include the patient name or ID, the case number and photos.</li>
+<li>Send a new scan. Return the original restoration if we ask for it.</li>
+<li>We review the case and confirm whether it's covered. Covered remakes go to the front of the line.</li>
+</ol>
+<p><strong>Remakes not covered by the warranty</strong> are priced case by case. We quote the fee before we start, and nothing is remade until you approve the quote.</p>
+<h3>11. Before you seat</h3>
+<ul>
+<li>Check every restoration for fit, contacts, occlusion and shade before you cement or bond it.</li>
+<li>If something isn't right, don't seat it. Call us and we'll make it right.</li>
+<li><strong>Seating a restoration means you've accepted its fit and shade.</strong> After that, the warranty in section 10 applies.</li>
+</ul>
+<h3>12. Changes and cancellations</h3>
+<ul>
+<li>Changes to a case are free until we begin work. After that, any extra time and material are billed.</li>
+<li>A cancelled case is billed for the work already done. Anything paid beyond that is refunded to your payment method or returned to your retainer.</li>
+</ul>
+<h3>13. Patient privacy and records</h3>
+<ul>
+<li>We handle patient information in line with HIPAA and use it only to make your patient's restoration. A Business Associate Agreement is available on request.</li>
+<li>We keep digital case files for at least 3 years, and up to 5, so a remake or replacement can start from the original design.</li>
+</ul>
+<h3>14. Clinical responsibility</h3>
+<ul>
+<li>Diagnosis, treatment planning, the prep and the seating are the dentist's clinical decisions. We make the restoration you prescribe.</li>
+<li>When we suggest a material or design, it's a recommendation. The prescribing dentist makes the final call.</li>
+<li>Our responsibility for any case is limited to remaking it or refunding the case fee.</li>
+</ul>
+<h3>15. Changes to these terms</h3>
+<p>We may update these terms. The current version is always at [[stepbae.com/terms]], and active accounts are told of any change by email. Cases already in the lab are handled under the terms in place when they arrived.</p>
+<p>These terms are governed by the laws of the State of North Carolina.</p>
+  <div class="foot">STEPBAE DENTAL LAB · 14315 COUNTRY LAKE DR, PINEVILLE, NC 28134 · INFO@STEPBAE.COM · STEPBAE.COM</div>
+</section>
+
+</body>
+</html>
