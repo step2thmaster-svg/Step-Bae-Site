@@ -8,6 +8,7 @@ const links = [
   { label: 'Dentist Partnership', href: '/partnership.html' },
   { label: 'Consultation', href: '/consultation.html' }, 
   { label: 'Insights', href: '/insights.html' },
+  { label: 'Videos', href: '/watch.html' },
   
 ]
 

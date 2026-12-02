@@ -2,7 +2,7 @@
 
 **Approved by Step:** Nov 6, 2026 · **Updated:** Nov 7, 2026 (content pillars, platform paces, YouTube library, edit styles, partner dentist spotlight)
 **Owner:** Mark (calendar, captions, outreach drafts); Claude (clip editing)
-**Accounts:** Instagram and Threads @step2thmaster · Facebook step2thmaster · TikTok @boynamedbae · YouTube @boynamedbae · LinkedIn (Step's personal profile, dentist-facing clips only)
+**Accounts:** Instagram and Threads @step2thmaster · Facebook step2thmaster · TikTok @step2thmaster · YouTube @stepbae · LinkedIn (Step's personal profile, dentist-facing clips only)
 
 ## Goals, in order
 

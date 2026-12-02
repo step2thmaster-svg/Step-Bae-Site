@@ -2,7 +2,7 @@
 
 **Status:** draft, waiting for Step's approval
 **Source clips:** `wmda-2016-clips.md` (Day 1, Heat 1, Provo, Utah; Dental Technicians Guild YouTube channel)
-**Accounts:** Instagram and Threads @step2thmaster · Facebook step2thmaster · TikTok @boynamedbae · YouTube Shorts @boynamedbae · LinkedIn (Step's personal profile)
+**Accounts:** Instagram and Threads @step2thmaster · Facebook step2thmaster · TikTok @step2thmaster · YouTube Shorts @stepbae · LinkedIn (Step's personal profile)
 **Files:** vertical clips (captions burned in) for Instagram Reels, TikTok, YouTube Shorts and Facebook; horizontal clips for LinkedIn.
 
 ## Before anything goes up

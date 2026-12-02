@@ -4,7 +4,7 @@ import { EMAIL } from './components/sendForm.js'
 
 // what the site collects and where it goes, in plain words: the two forms, the Mini Steps chat (its AI answers
 // included), and the services the site runs on. Update the date whenever any of this changes.
-const UPDATED = 'November 2, 2026'
+const UPDATED = 'November 24, 2026'
 
 const sections = [
   {
@@ -25,7 +25,7 @@ const sections = [
   {
     title: 'The services this site runs on',
     text: [
-      'The site is hosted by Vercel, which may record technical details such as your IP address to deliver pages and protect the site from abuse. Fonts load from Google Fonts. We don’t use advertising or tracking cookies, and we don’t sell or share your information for marketing.',
+      'The site is hosted by Vercel, which may record technical details such as your IP address to deliver pages and protect the site from abuse. Fonts load from Google Fonts. We use Google Analytics, which uses cookies to show us how visitors find and use the site (for example, which pages are viewed and on what kind of device). You can block or delete cookies in your browser settings. We don’t sell your information.',
     ],
   },
   {

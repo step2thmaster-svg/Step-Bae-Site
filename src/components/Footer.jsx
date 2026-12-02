@@ -7,6 +7,7 @@ const explore = [
   { label: 'About', href: '/about.html' },
   { label: 'Craftsmanship', href: '/craftsmanship.html' },
   { label: 'Insights', href: '/insights.html' },
+  { label: 'Videos', href: '/watch.html' },
 ]
 
 const work = [
@@ -17,8 +18,8 @@ const work = [
 const social = [
   { label: 'Instagram', href: 'https://www.instagram.com/step2thmaster/', Icon: Instagram },
   { label: 'Facebook', href: 'https://www.facebook.com/step2thmaster/', Icon: Facebook },
-  { label: 'TikTok', href: 'https://www.tiktok.com/@boynamedbae', Icon: TikTok },
-  { label: 'YouTube', href: 'https://www.youtube.com/@boynamedbae', Icon: YouTube },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@step2thmaster', Icon: TikTok },
+  { label: 'YouTube', href: 'https://www.youtube.com/@stepbae', Icon: YouTube },
 ]
 
 function Column({ title, children }) {
@@ -92,7 +93,7 @@ export default function Footer() {
           <span>© {new Date().getFullYear()} STEPBAE Dental Laboratory. All rights reserved.</span>
           <div className="flex gap-6">
             <a href="/privacy.html" className="transition-colors hover:text-gold">Privacy Policy</a>
-            <a href="#" className="transition-colors hover:text-gold">Terms of Service</a>
+            <a href="/terms.html" className="transition-colors hover:text-gold">Terms of Service</a>
           </div>
         </div>
       </div>

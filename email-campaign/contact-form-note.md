@@ -18,7 +18,7 @@ What our dentists count on:
 - The best veneers you'll place.
 - Predictable posterior work.
 
-This month, new practices get 15% off their first case. We accept scans from every intraoral scanner, with a 10-business-day standard turnaround and a 5-year warranty.
+Through January, new practices get 15% off their first case. We accept scans from every intraoral scanner, with a 10-business-day standard turnaround and a 5-year warranty.
 
 If you have a case coming up, reply to info@stepbae.com and we'll set up your account and connect your scanner. See our work at stepbae.com.
 

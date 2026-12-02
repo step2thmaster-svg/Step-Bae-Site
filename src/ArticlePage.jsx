@@ -54,8 +54,8 @@ const authors = {
     sameAs: [
       'https://www.instagram.com/step2thmaster/',
       'https://www.facebook.com/step2thmaster/',
-      'https://www.tiktok.com/@boynamedbae',
-      'https://www.youtube.com/@boynamedbae',
+      'https://www.tiktok.com/@step2thmaster',
+      'https://www.youtube.com/@stepbae',
     ],
   },
   stepbae: {

@@ -53,7 +53,7 @@ Suggested pace: **4 vertical posts a week** (Mon, Tue, Thu, Fri) plus **1 Linked
 
 **Ballpark:** 3–4 commentary videos × ~20 clips ≈ 60–80 clips ≈ 15–20 weeks of posts at 4 a week. This is based on one video's yield, not a promise.
 
-**Recommendation: unicycle footage goes on Step's personal accounts (@boynamedbae) only, not on STEPBAE's.**
+**Recommendation: unicycle footage goes on Step's personal accounts only (TikTok and YouTube were @boynamedbae until Nov 25, 2026; now @step2thmaster and @stepbae, so a separate personal account would be needed), not on STEPBAE's.**
 Why: STEPBAE's accounts exist to make dentists trust the lab with cases. Greenway rides say nothing about contacts, veneers or posterior work, and they push the dental clips down the feed. They're also hard to cut. Our pipeline finds good moments through what Step says, and these videos probably have little talking, so there's 45+ hours of footage with nothing to search. If Step wants them on @boynamedbae, they come after the commentary videos. That's personal time, not a business job. A link to stepbae.com in the @boynamedbae bio is enough of a bridge.
 
 ## 4. How we measure (check Fri Dec 4)

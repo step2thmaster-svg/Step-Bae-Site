@@ -1,4 +1,6 @@
-# Featured heads-up messages: Phase 1 (Nov 9, 2026 to Feb 25, 2027)
+# Featured heads-up messages: Phase 1 (Nov 23, 2026 to Feb 25, 2027)
+
+_Re-dated Nov 19 for the Nov 23 launch. Porcelain Secrets now runs Nov 24, 28, 29, 30; Brumm's three clips run Dec 3–5 (one heads-up on Dec 2); "He thought he lost" moved to Thu Dec 10. Holiday and later dates are unchanged._
 
 **Status:** draft, for Step's approval. Nothing here has been sent. Updated Nov 6 with Step's answers (Brumm and Bill notes now standard, Sean released, Aria Collab, GC lecture title).
 **Goes with:** `posting-calendar-phase1.csv` (the "featured-person heads-up" column lists the same people and send dates).
@@ -12,54 +14,18 @@
 
 ---
 
-## Sun Nov 8, 2026
+## Sun Nov 22, 2026 (the night before launch)
 
 **To Eugene Royzengurt** (season kickoff · FB: facebook.com/eugene.royzengurt)
 > Hey Eugene, tomorrow I start posting clips from the 2nd WMDA, the ones we called together. First one is our opener: "The worst two announcers. On purpose." You're in almost all of them, and you're the star of a lot of them. I'll send you a heads-up on the days your shout-out card runs. First file attached. Feel free to share any of them. That was a good weekend.
 
 **To the Dental Technicians Guild (Von Grow)**
-> Hi Von, thanks again for saying yes to the 2nd WMDA footage. The first clip goes up tomorrow, Mon Nov 9, on Instagram, Facebook, TikTok, YouTube Shorts and LinkedIn, with the Guild credited. File attached. Feel free to share it with the Guild. I'll send you the ones with the Guild card ahead of time too.
+> Hi Von, thanks again for saying yes to the 2nd WMDA footage. The first clip goes up tomorrow, Mon Nov 23, on Instagram, Facebook, TikTok, YouTube Shorts and LinkedIn, with the Guild credited. File attached. Feel free to share it with the Guild. I'll send you the ones with the Guild card ahead of time too.
 
-## Tue Nov 10
+## Mon Nov 23
 
 **To Kai Ren Chiang** (IG @kairenchiang)
-> Hi Kai, hope all is well in Taiwan. Tomorrow we start a four-part series from the 2nd WMDA called Porcelain Secrets, and it's built around your work at the bench: Nov 11, 13, 15 and 16. Part 1 is attached. I'll send an Instagram Collab invite from @step2thmaster so it shows on your profile too, if you'd like. Feel free to share. Your work still holds up.
-
-## Thu Nov 12
-
-**To Eugene Royzengurt**
-> Eugene, your shout-out card is on tomorrow's clip, Porcelain Secrets Part 2: "It's never just a shade tab." With your new photo. File attached, feel free to share.
-
-## Sat Nov 14
-
-**To Ryan Sungmin Lim** (FB: facebook.com/korsm830)
-> Hi Ryan, tomorrow's clip from the 2nd WMDA is the wet tray vs dry tray moment, and your tray is in it, next to Kai's. File attached. Feel free to share. Your own clips come up later this season too.
-
-**To Smile Line USA** (find contact · smilelineusa.com)
-> Hi [[name]], this is Step Bae, CDT, DTG from STEPBAE. Tomorrow I'm posting a short clip from the 2nd World Mixed Dental Arts Championship (2016) where Ryan Sungmin Lim works on a Smile Line tray, and the clip ends with a shout-out to Smile Line USA and smilelineusa.com. File attached. You're welcome to share it on your channels.
-
-## Sun Nov 15
-
-**To the Dental Technicians Guild (Von Grow)**
-> Von, tomorrow's clip is the Porcelain Secrets finale, "Only 7 minutes to work," and it closes on the Guild card. File attached. Feel free to share.
-
-## Tue Nov 17
-
-**To Richard Paek, CDT** (IG @ariadentalimplantcenter, his practice)
-> Hi Richard, tomorrow I'm posting "The VITA shade trick" from the 2nd WMDA, the moment you took the risk with VITA. It ends with a shout-out to you and Aria Dental Implant Center, with your new photo. I'll send a Collab invite to @ariadentalimplantcenter so it shows on Aria's page too, if that works for you. File attached, feel free to share. Your intro video gets its own post in February.
-
-**To VITA** (find contact)
-> Hi [[name]], this is Step Bae, CDT, DTG from STEPBAE. Tomorrow I'm posting a short clip from the 2nd World Mixed Dental Arts Championship (2016) about VITA porcelain matching 3D-Master shades straight from the bottle. File attached. You're welcome to share it.
-
-## Thu Nov 19
-
-**To Dr. Michael Brumm** (FB @StruppandBrummSeminars)
-> Mike, fair warning: tomorrow I'm posting "Stick to your day job" from the 2nd WMDA. With love. The clip ends with a shout-out to you and your Feb 26–27 seminar in Clearwater Beach. File attached. Feel free to share. Two more with you are coming Dec 4 and 5.
-
-## Sun Nov 22
-
-**To Hoffman Panameño** (find handle)
-> Hi Hoffman, tomorrow's clip from the 2nd WMDA has you in the Damaged Goods hat, "the baller at the bench," and the shout-out card is yours. File attached. Feel free to share.
+> Hi Kai, hope all is well in Taiwan. Tomorrow we start a four-part series from the 2nd WMDA called Porcelain Secrets, and it's built around your work at the bench: Nov 24, 28, 29 and 30. Part 1 is attached. I'll send an Instagram Collab invite from @step2thmaster so it shows on your profile too, if you'd like. Feel free to share. Your work still holds up.
 
 ## Tue Nov 24
 
@@ -71,20 +37,33 @@
 **To Kai Ren Chiang**
 > Kai, tomorrow's clip is the moment I said on the live stream that I couldn't match your work. Still true. File attached. I'll send the Collab invite again. Feel free to share.
 
+## Fri Nov 27
+
+**To Eugene Royzengurt**
+> Eugene, your shout-out card is on tomorrow's clip, Porcelain Secrets Part 2: "It's never just a shade tab." With your new photo. File attached, feel free to share.
+
+## Sat Nov 28
+
+**To Ryan Sungmin Lim** (FB: facebook.com/korsm830)
+> Hi Ryan, tomorrow's clip from the 2nd WMDA is the wet tray vs dry tray moment, and your tray is in it, next to Kai's. File attached. Feel free to share. Your own clips come up later this season too.
+
+**To Smile Line USA** (find contact · smilelineusa.com)
+> Hi [[name]], this is Step Bae, CDT, DTG from STEPBAE. Tomorrow I'm posting a short clip from the 2nd World Mixed Dental Arts Championship (2016) where Ryan Sungmin Lim works on a Smile Line tray, and the clip ends with a shout-out to Smile Line USA and smilelineusa.com. File attached. You're welcome to share it on your channels.
+
 ## Sun Nov 29
 
-**To Ryan Sungmin Lim**
-> Ryan, tomorrow's clip is "He thought he lost," the story of you whispering that you'd lost and then winning. The bribe joke stays in, obvious joke. File attached. Feel free to share.
+**To the Dental Technicians Guild (Von Grow)**
+> Von, tomorrow's clip is the Porcelain Secrets finale, "Only 7 minutes to work," and it closes on the Guild card. File attached. Feel free to share.
 
 ## Tue Dec 1
 
 **To the Dental Technicians Guild (Von Grow)**
 > Von, tomorrow's clip is "Same name. Different color." It ends with the Guild card again. File attached.
 
-## Thu Dec 3
+## Wed Dec 2
 
-**To Dr. Michael Brumm**
-> Mike, part two of the roast, as promised: "When a dentist sits at our bench" tomorrow and "Stick to your day job, Doc" on Saturday. The second one ends with what I really believe, that dentists and technicians should learn each other's side. Both files attached. Feel free to share.
+**To Dr. Michael Brumm** (FB @StruppandBrummSeminars)
+> Mike, fair warning: it's your week. Tomorrow I'm posting "Stick to your day job" from the 2nd WMDA. With love. It ends with a shout-out to you and your Feb 26–27 seminar in Clearwater Beach. Then "When a dentist sits at our bench" on Friday and "Stick to your day job, Doc" on Saturday, and that one ends with what I really believe, that dentists and technicians should learn each other's side. All three files attached. Feel free to share.
 
 ## Sun Dec 6
 
@@ -95,6 +74,19 @@
 
 **To Sean Park** (find handle)
 > Hi Sean, I'm posting your live layering demo from the 2nd WMDA as three short clips: "Build it inside a jig" tomorrow, "Know your shrinkage" on Friday, and "Start brighter underneath" on Dec 16. Each one ends with a shout-out to you as Director of YM Prestige at YM Dental Lab. First file attached. If you'd rather I hold any of them, just tell me.
+
+## Wed Dec 9
+
+**To Ryan Sungmin Lim**
+> Ryan, tomorrow's clip is "He thought he lost," the story of you whispering that you'd lost and then winning. The bribe joke stays in, obvious joke. File attached. Feel free to share.
+
+## Sat Dec 12
+
+**To Richard Paek, CDT** (IG @ariadentalimplantcenter, his practice)
+> Hi Richard, tomorrow I'm posting "The VITA shade trick" from the 2nd WMDA, the moment you took the risk with VITA. It ends with a shout-out to you and Aria Dental Implant Center, with your new photo. I'll send a Collab invite to @ariadentalimplantcenter so it shows on Aria's page too, if that works for you. File attached, feel free to share. Your intro video gets its own post in February.
+
+**To VITA** (find contact)
+> Hi [[name]], this is Step Bae, CDT, DTG from STEPBAE. Tomorrow I'm posting a short clip from the 2nd World Mixed Dental Arts Championship (2016) about VITA porcelain matching 3D-Master shades straight from the bottle. File attached. You're welcome to share it.
 
 ## Sun Dec 13
 
@@ -170,6 +162,11 @@
 
 **To Eugene Royzengurt**
 > Eugene, Denture Color runs tomorrow and Friday: "Intrinsic vs superficial" and "What are the lines on the model?" Your card on both. Files attached.
+
+## Fri Jan 22
+
+**To Hoffman Panameño** (find handle)
+> Hi Hoffman, tomorrow's clip from the 2nd WMDA has you in the Damaged Goods hat, "the baller at the bench," and the shout-out card is yours. File attached. Feel free to share.
 
 ## Sun Jan 24
 
